@@ -1,4 +1,4 @@
-# LKP-4B – Integrasi Database MongoDB Atlas
+# Integrasi API dengan MongoDB Atlas
 
 ## 1. Deskripsi Proyek
 
@@ -30,6 +30,8 @@ lpk-4b/
 │
 ├── routes/
 │   └── items.js
+│
+├── screenshot/
 │
 ├── .env
 ├── .gitignore
