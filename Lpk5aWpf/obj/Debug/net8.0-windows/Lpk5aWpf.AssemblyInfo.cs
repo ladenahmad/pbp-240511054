@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lpk5aWpf")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ffb63a96e4a5fa8b08272b2199db73b9a92461f0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lpk5aWpf")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lpk5aWpf")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

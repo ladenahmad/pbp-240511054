@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ASUS\\Documents\\sem 5\\Pemrograman Berbasis Platform\\Tugas Individu\\pbp-240511054\\Lpk5aWpf\\Lpk5aWpf.csproj",
+      "projectUniqueName": "C:\\Users\\ASUS\\Downloads\\Pertemuan 9\\Pertemuan 9\\CSharp\\Lpk5aWpf\\Lpk5aWpf.csproj",
       "projectName": "Lpk5aWpf",
-      "projectPath": "C:\\Users\\ASUS\\Documents\\sem 5\\Pemrograman Berbasis Platform\\Tugas Individu\\pbp-240511054\\Lpk5aWpf\\Lpk5aWpf.csproj",
+      "projectPath": "C:\\Users\\ASUS\\Downloads\\Pertemuan 9\\Pertemuan 9\\CSharp\\Lpk5aWpf\\Lpk5aWpf.csproj",
       "packagesPath": "C:\\Users\\ASUS\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ASUS\\Documents\\sem 5\\Pemrograman Berbasis Platform\\Tugas Individu\\pbp-240511054\\Lpk5aWpf\\obj\\",
+      "outputPath": "C:\\Users\\ASUS\\Downloads\\Pertemuan 9\\Pertemuan 9\\CSharp\\Lpk5aWpf\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ASUS\\AppData\\Roaming\\NuGet\\NuGet.Config"
