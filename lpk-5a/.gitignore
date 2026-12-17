@@ -1,0 +1,6 @@
+# JavaFX / Maven
+**/target/
+
+# C# WPF / .NET
+**/bin/
+**/obj/
