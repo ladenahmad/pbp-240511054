@@ -1,0 +1,39 @@
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\bin\Debug\net8.0-windows\Lpk5aWpf.exe
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\bin\Debug\net8.0-windows\Lpk5aWpf.deps.json
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\bin\Debug\net8.0-windows\Lpk5aWpf.runtimeconfig.json
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\bin\Debug\net8.0-windows\Lpk5aWpf.dll
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\bin\Debug\net8.0-windows\Lpk5aWpf.pdb
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf_MarkupCompile.cache
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.g.resources
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.AssemblyInfoInputs.cache
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.AssemblyInfo.cs
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.dll
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\refint\Lpk5aWpf.dll
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.pdb
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.genruntimeconfig.cache
+C:\Users\ASUS\Downloads\Pertemuan 9\Pertemuan 9\CSharp\Lpk5aWpf\obj\Debug\net8.0-windows\ref\Lpk5aWpf.dll
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\bin\Debug\net8.0-windows\Lpk5aWpf.exe
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\bin\Debug\net8.0-windows\Lpk5aWpf.deps.json
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\bin\Debug\net8.0-windows\Lpk5aWpf.runtimeconfig.json
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\bin\Debug\net8.0-windows\Lpk5aWpf.dll
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\bin\Debug\net8.0-windows\Lpk5aWpf.pdb
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf_MarkupCompile.cache
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.g.resources
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.AssemblyInfoInputs.cache
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.AssemblyInfo.cs
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.sourcelink.json
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.dll
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\refint\Lpk5aWpf.dll
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.pdb
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\Lpk5aWpf.genruntimeconfig.cache
+C:\Users\ASUS\Documents\sem 5\Pemrograman Berbasis Platform\Tugas Individu\pbp-240511054\Lpk5aWpf\obj\Debug\net8.0-windows\ref\Lpk5aWpf.dll
